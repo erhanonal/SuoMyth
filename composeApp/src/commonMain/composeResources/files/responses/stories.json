@@ -1,0 +1,54 @@
+{
+  "stories": [
+    {
+      "id": "1",
+      "title": "The Birth of the World and Väinämöinen",
+      "image": "files/images/story1.png"
+    },
+    {
+      "id": "2",
+      "title": "The Oak Tree and the First Barley",
+      "image": "files/images/story2.png"
+    },
+    {
+      "id": "3",
+      "title": "The Song Duel of Väinämöinen and Joukahainen",
+      "image": "files/images/story3.png"
+    },
+    {
+      "id": "4",
+      "title": "The Fate of Aino",
+      "image": "files/images/story4.png"
+    },
+    {
+      "id": "5",
+      "title": "Väinämöinen and the Maiden of the Sea",
+      "image": "files/images/story5.png"
+    },
+    {
+      "id": "6",
+      "title": "The Fall of Väinämöinen",
+      "image": "files/images/story6.png"
+    },
+    {
+      "id": "7",
+      "title": "The Drift and the Bargain",
+      "image": "files/images/story7.png"
+    },
+    {
+      "id": "8",
+      "title": "The Challenge of the Maiden",
+      "image": "files/images/story8.png"
+    },
+    {
+      "id": "9",
+      "title": "The Origin of Iron and the Healing of Väinämöinen",
+      "image": "files/images/story9.png"
+    },
+    {
+      "id": "10",
+      "title": "The Forging of the Sampo",
+      "image": "files/images/story10.png"
+    }
+  ]
+}

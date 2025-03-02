@@ -1,14 +1,44 @@
-This is a Kotlin Multiplatform project targeting Android, iOS.
+# SuoMyth
 
-* `/composeApp` is for code that will be shared across your Compose Multiplatform applications.
-  It contains several subfolders:
-  - `commonMain` is for code that’s common for all targets.
-  - Other folders are for Kotlin code that will be compiled for only the platform indicated in the folder name.
-    For example, if you want to use Apple’s CoreCrypto for the iOS part of your Kotlin app,
-    `iosMain` would be the right folder for such calls.
+> ** Work in Progress** - This project is currently under active development. Features and
+> functionality may change as development continues.
 
-* `/iosApp` contains iOS applications. Even if you’re sharing your UI with Compose Multiplatform, 
-  you need this entry point for your iOS app. This is also where you should add SwiftUI code for your project.
+A modern Kotlin Multiplatform app showcasing Finnish mythology through stories and poems, built with
+Compose Multiplatform and Material 3 design.
 
+## Screenshots
 
-Learn more about [Kotlin Multiplatform](https://www.jetbrains.com/help/kotlin-multiplatform-dev/get-started.html)…
+<div align="center">
+  <img src="screenshots/story_card_view.png" alt="Story Card View" width="300"/>
+  <img src="screenshots/story_detail_view.png" alt="Story Detail View" width="300"/>
+</div>
+
+*The app features a beautiful Material 3 design with rich imagery showcasing Finnish mythology
+stories like "The Birth of the World and Väinämöinen"*
+
+## Technologies Used
+
+### **Core Framework**
+
+- **Kotlin Multiplatform Mobile (KMP)** - Share business logic across platforms
+- **Compose Multiplatform** - Modern declarative UI framework
+- **Material 3 Design System** - Latest Material Design components and theming
+
+## Data Architecture
+
+** Important Note**: Currently, the app uses **simulated network data** stored as JSON files within
+the application bundle. This approach allows for:
+
+- **Rapid prototyping** without backend dependencies
+- **Consistent demo experience** across all devices
+- **Offline-first functionality** during development
+
+The JSON data structure is designed to mirror real API responses, making the transition to actual
+network calls seamless when backend services are implemented.
+
+```
+ Data Structure
+├──  stories.json - Story metadata and content
+├──  poems.json - Poem collection data
+└──  Future: REST API integration planned
+```
